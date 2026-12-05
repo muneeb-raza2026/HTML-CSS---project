@@ -1,0 +1,39 @@
+
+#contact {
+    width: 60%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: lightgray;
+    border-radius: 10px;
+}
+
+#contact h2 {
+    text-align: center;
+    color: crimson;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+#contact input,
+#contact textarea {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-family: Cambria;
+}
+
+#contact button {
+    padding: 10px;
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: darkred;
+}
